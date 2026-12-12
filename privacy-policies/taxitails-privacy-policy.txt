@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective Date:** August 20, 2026
+**Effective Date:** December 12, 2026
 
 **Critter Cab Company** is developed by **Nanopaw** ("we," "us," or "our"). This Privacy Policy describes what information we collect when you play Critter Cab Company, how we use it, and your rights in relation to it.
 
@@ -147,24 +147,16 @@ Third-party providers such as Microsoft PlayFab and Photon may retain informatio
 
 ## Your Rights
 
-### Deletion of Your Data
-
-All players, regardless of where they live, can request deletion of their
-Critter Cab Company account and the personal data associated with it. To
-make a request, email us at the address below from the contact details you
-use for the game, and include your in-game display name so we can locate
-your account. We will delete your account data from our systems and ask
-our service providers (such as Microsoft PlayFab) to do the same, within a
-reasonable period after we verify the request.
-
-Please note that third-party providers such as Microsoft PlayFab and Photon
-may retain some information according to their own retention policies, and
-we may retain limited data where we are legally required to.
-
-### Other Rights
+**Deletion:** All players, regardless of where they live, may request
+deletion of their Critter Cab Company account data at any time. To do so,
+email us at the address below from the contact details associated with
+your request, and we will delete the game account and online data we hold
+about you (including data stored with our service providers where we are
+able to do so). This right is not limited by your country or region.
 
 Depending on where you live, you may also have additional rights
-regarding your personal information, which may include the right to:
+regarding your personal information under applicable law, which may
+include the right to:
 
 * Request access to personal data we hold about you
 * Request correction of inaccurate information
