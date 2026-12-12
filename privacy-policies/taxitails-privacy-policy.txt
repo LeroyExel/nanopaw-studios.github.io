@@ -147,15 +147,32 @@ Third-party providers such as Microsoft PlayFab and Photon may retain informatio
 
 ## Your Rights
 
-Depending on where you live, you may have rights regarding your personal information, which may include the right to:
+### Deletion of Your Data
+
+All players, regardless of where they live, can request deletion of their
+Critter Cab Company account and the personal data associated with it. To
+make a request, email us at the address below from the contact details you
+use for the game, and include your in-game display name so we can locate
+your account. We will delete your account data from our systems and ask
+our service providers (such as Microsoft PlayFab) to do the same, within a
+reasonable period after we verify the request.
+
+Please note that third-party providers such as Microsoft PlayFab and Photon
+may retain some information according to their own retention policies, and
+we may retain limited data where we are legally required to.
+
+### Other Rights
+
+Depending on where you live, you may also have additional rights
+regarding your personal information, which may include the right to:
 
 * Request access to personal data we hold about you
 * Request correction of inaccurate information
-* Request deletion of your account data
 * Object to certain forms of processing
 * Request restriction of certain processing
 
-To exercise applicable rights or ask questions about your data, please contact us using the contact information below.
+To exercise any of these rights or ask questions about your data, please
+contact us using the contact information below.
 
 ---
 
